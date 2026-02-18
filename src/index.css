@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+
+form{
+  padding: 20px;
+  margin: 10px;
+  background-color: rgb(20, 20, 20);
+  display: flex;
+  gap: 10px;
+}
+
+input,button{
+  padding: 5px 10px;
+
+}
+
+
+.card{
+  width: calc(100%-10px);
+  margin: 5px;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(26, 26, 26);
+  padding: 20px;
+
+}
+
+.name,.email{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: center;
+
+
+}
+h1{
+  font-size: 18px;
+  color: rgb(239, 239, 238);
+}
+
+h2{
+  font-size: 14px;
+  color: rgb(150, 150, 150);
+}
